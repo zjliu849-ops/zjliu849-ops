@@ -1,16 +1,20 @@
-## Hi there 👋
+# 你好，我是刘哥 👋
 
-<!--
-**zjliu849-ops/zjliu849-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**昨日一去不复回，恒大明日更辉煌！**
 
-Here are some ideas to get you started:
+我正在探索 AI 工具、自动化和低成本项目，希望把实用的开源工具变成真正能用的效率和机会。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 现在关注
+
+- 🤖 AI 效率工具与智能助手
+- ⚙️ 自动化工作流
+- 🧩 实用的浏览器插件和开源项目
+- 💡 低成本、可验证的赚钱机会
+
+## 我的原则
+
+- 先观察，再验证，不盲目投入
+- 低成本优先，数据说话
+- 尊重开源协议，不拿别人的成果冒充自己的
+
+这是我的第一个 GitHub 仓库，新的开始，从这里出发。
